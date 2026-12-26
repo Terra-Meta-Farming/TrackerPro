@@ -11,18 +11,22 @@ h1{font-size:1.8em}h2{font-size:1.2em;margin-top:1.6em}
 </head>
 <body>
 <h1>TrackerPro privacy policy</h1>
-<p>Last updated: 24 December 2026</p>
+<p>Last updated: 26 December 2026</p>
 
-<p>TrackerPro is an offline Windows app for keeping track of applications, deadlines and follow-up emails. It is published by Terra_farmer.</p>
+<p>TrackerPro is a Windows app for keeping track of applications, deadlines and follow-up emails. It works without the internet, except for the features listed below. It is published by Terra_farmer.</p>
+<p>This page also covers version 1.0.2.0. Version 1.0.1.0 does not have the position search, the online AI choices, OpenRouter, the Claude add-on, the Accounts button, the "Report..." button, the document boxes, the cover letter editor or the reading of PDF files yet.</p>
 
 <h2>What TrackerPro stores</h2>
-<p>Everything you enter, such as names, email addresses, links, dates, notes and settings, is saved only on your own PC. TrackerPro has no user accounts and no server of its own, and it does not upload, sell or share your data.</p>
+<p>Everything you enter, such as names, email addresses, links, dates, interview dates, calendar events, notes and settings, is saved only on your own PC. TrackerPro has no user accounts and no server of its own, and it does not sell your data. Your data leaves your PC only through the features listed under "When TrackerPro uses the internet".</p>
 <ul>
-<li>Your entries, settings and calendar are kept in the app's own data folder and encrypted with Windows (DPAPI) for your Windows account.</li>
+<li>Your entries, settings, calendar, cover letters with their saved versions, and the links in the document boxes are kept in the app's own data folder and encrypted with Windows (DPAPI) for your Windows account.</li>
 <li>A small log of start times, reminder times and errors, and any icon pictures you add yourself, are kept unencrypted in the same folder.</li>
 <li>An encrypted safety copy of your entries is kept in "Documents\PhD Tracker backup". You can switch it off in Settings.</li>
 <li>Application folders you create, your documents in them, and webpages you save as PDF or HTML are ordinary, unencrypted files in the folder you choose. If your Documents folder is synced by OneDrive, those files are synced too.</li>
-<li>CSV and calendar exports are unencrypted. Backups you export are protected with the password you choose.</li>
+<li>If you allow it, the app changes the language mark in the DOCX and ODT files of an application and keeps an encrypted copy of each file first.</li>
+<li>The app reads a PDF, a Word or LibreOffice file, or a search file only when you choose it. This happens on your computer.</li>
+<li>A cover letter that you save as a Word file or PDF, or open in another program, is an ordinary, unencrypted file in your folder. Word, LibreOffice or another program opens only when you click, and then that program's own privacy rules apply.</li>
+<li>CSV and calendar exports (such as .ics files) are unencrypted. Backups you export are protected with the password you choose.</li>
 </ul>
 
 <h2>What TrackerPro does not collect</h2>
@@ -33,10 +37,19 @@ h1{font-size:1.8em}h2{font-size:1.2em;margin-top:1.6em}
 <ul>
 <li><b>Reading an advert</b> (autofill, reading the documents list, and optional background reading, which is off at first): the app downloads the advert page from its website.</li>
 <li><b>Finding a research group page</b> ("Find online", "Ask local AI", or autofill when no group link is found): the app sends the contact person's name, the university, the words "research group" and the domain of the contact's email address to DuckDuckGo, and to Bing if DuckDuckGo finds nothing.</li>
-<li><b>Ask local AI</b>: the found pages and the entry's details are passed to Ollama running on your own PC. Nothing is sent to an online AI service.</li>
 <li><b>Saving a webpage</b> (when you click, or after saving an entry if you switch that on; off at first): the app loads the page directly and through Microsoft Edge in the background to make a PDF.</li>
 <li><b>Links, split view and email</b>: these open in your own browser, Gmail, mail app or Outlook. For Gmail and other web mail you choose (such as Outlook.com, Yahoo or your own web mail address), the recipient, subject and email text are placed in the web address sent to that site, so they may stay in your browser history. Those services have their own privacy policies.</li>
+<li><b>Position search</b>: when you click a portal or one of your own searches or search pages, it opens in your browser, and that website receives the search words. If you switch on automatic reading, the app loads the public feeds that you ticked. This is off at the start. Your entries and documents are not sent.</li>
+<li><b>Refine, Translate, Check grammar and Fix spelling</b>: you choose what does the work. "Quick check", Ollama and other programs on your own computer work without the internet. Everything else gets a text only when you click for it, and the app tells you once before the first use where the text goes.</li>
+<li><b>AI pages, translation pages and Gmail in the browser</b>: the app copies your text and opens the page. You paste the text yourself. Then the rules of that company apply.</li>
+<li><b>Accounts button</b>: opens the page you choose (LinkedIn, ORCID and others, or your own address) in your browser. You sign in there; the app never asks for or keeps a password.</li>
+<li><b>"Report..." at an AI answer</b>: the app copies your report and opens a form (Google Forms) in your browser. Nothing is sent before you paste and send it there. You do not need an account and the form does not ask for your email address. Reports are stored with Google Forms and in a private GitHub project that only the publisher can open. Please leave out names, email addresses, passwords and the text of your documents.</li>
+<li><b>OpenRouter</b> (off until you sign in): when you click, the text goes to OpenRouter and to the company that runs the model you chose. When you open the OpenRouter window while signed in, or ask for the list of models, the app loads that list. The key for your OpenRouter account is encrypted for your Windows account, stays on your computer and is not part of a backup. "Sign out" deletes it from your computer.</li>
+<li><b>Claude add-on</b> (off until you switch it on and install it in the Claude app): at first Claude gets only the texts that you put on the waiting list. You can also allow it to read other parts that you tick. What it reads goes to Anthropic under your own Claude account. Results are proposals; nothing changes until you accept them.</li>
 </ul>
+
+<h2>AI on your own computer</h2>
+<p>"Ask local AI", Refine, Translate and the companion can use Ollama or another program on your own computer, if you have installed it. The app sends the text only to that program on your computer. The companion can also use the Claude app; then the text goes to Anthropic. "Ask local AI" also searches the web for a research group page, as described above.</p>
 
 <h2>Trial and purchases</h2>
 <p>The current version has no trial and nothing to buy. In a later version, TrackerPro can be tried free for 14 days, and plans are then bought through the Microsoft Store. Payments will be handled by Microsoft under the Microsoft Privacy Statement, and TrackerPro will never see your card or payment details. It will only ask the Store whether a licence is active, and it will keep the trial start date and the last licence status, encrypted, on your PC. When a licence ends, your data will stay on your PC and can still be viewed and exported.</p>
